@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Favourite Things & Activities</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { margin:0; font-family:'Segoe UI',sans-serif; background:#f8f9fa; color:#333; }
+    header { display:flex; justify-content:space-between; align-items:center; padding:1rem 3rem; background:#fff; box-shadow:0 2px 5px rgba(0,0,0,0.1); }
+    header h1 { color:#5a2ecc; }
+    nav a { margin-left:2rem; text-decoration:none; color:#333; font-weight:500; transition:color 0.3s; }
+    nav a:hover { color:#5a2ecc; }
+    .content { padding:4rem 3rem; }
+    h2 { color:#5a2ecc; }
+    footer { text-align:center; padding:2rem; color:#777; }
+    .fade { animation:fadeIn 2s ease-in; }
+    @keyframes fadeIn { from{opacity:0;} to{opacity:1;} }
+
+    /* Keep your existing layout and boxes */
+    .skills-section { display:flex; gap:30px; justify-content:center; margin:2rem auto; max-width:1200px; }
+    .skills-box { flex:0 0 50%; background:#fff; padding:1.5rem; border-radius:12px; box-shadow:0 2px 8px rgba(0,0,0,0.1); }
+    .timeline { position:relative; margin:2rem auto; padding-left:30px; border-left:3px solid #5a2ecc; max-width:600px; }
+    .timeline-dot { position:absolute; left:-12px; top:5px; width:20px; height:20px; background-color:#5a2ecc; border-radius:50%; border:3px solid white; box-shadow:0 0 0 3px #5a2ecc33; }
+    .btn { display:inline-block; margin-top:1.5rem; padding:0.8rem 1.6rem; background:#5a2ecc; color:#fff; font-weight:600; border-radius:8px; text-decoration:none; }
+    .btn:hover { background:#7d4cff; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Portfolio</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="favourite.html">Favourite</a>
+      <a href="places.html">Places</a>
+    </nav>
+  </header>
+
+  <h2 id="fav-title">My Favourite Things & Activities</h2>
+
+  <!-- Favourite Thing Section -->
+  <section class="section" style="padding:2rem 3rem;">
+    <h2 style="color:#5a2ecc;">My Favourite Thing – Smartphone</h2>
+    <div class="inner-box" style="background:#fff; padding:1.5rem; border-radius:12px; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+      <p>
+        One of my all–time favourite things is my smartphone. It is a device that I use daily, whether it is
+        for studying, communicating, or relaxing. My smartphone allows me to stay connected with my friends
+        and family, especially when I am away from home or busy with university work. I often use it to access
+        important apps such as Canvas, Outlook, and Google Docs, which makes my study routine much more
+        organised and efficient.
+      </p>
+      <p>
+        Apart from academics, my smartphone also supports many of my hobbies. I use it to listen to podcasts,
+        watch cricket highlights, and explore new technology–related videos. The camera on my phone allows
+        me to capture memorable moments, especially during outings and events. I also enjoy mobile gaming
+        during my free time, as it helps me relax and unwind after a long day. Because of how meaningful and
+        convenient my smartphone is in my everyday life, it has become one of my most valued possessions.
+      </p>
+
+  <img src="iphone.jpg" alt="iphone" style="max-width:250px; border-radius:15px; margin-left:20px;">
+
+      <p>
+        Learn more about smartphones here: 
+        <a href="https://en.wikipedia.org/wiki/Smartphone" target="_blank">Smartphone Information</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Favourite Activity Section -->
+  <section class="section" style="padding:2rem 3rem;">
+    <h2 style="color:#5a2ecc;">My Favourite Activity – Playing Cricket</h2>
+    <div class="inner-box" style="background:#fff; padding:1.5rem; border-radius:12px; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+      <p>
+        Playing cricket is one of my favourite activities. I grew up watching cricket matches with my family,
+        and over time it became a major part of my life. I enjoy the strategy, teamwork, and fast–paced nature
+        of the game. Whether I am bowling, batting, or fielding, I always feel energised and motivated. Cricket
+        helps me stay active, improves my coordination, and allows me to work closely with others.
+      </p>
+      <p>
+        Beyond the physical benefits, cricket is also something that brings people together. I often play with
+        my friends on weekends, and sometimes we organise friendly neighbourhood matches. These games are
+        always full of excitement and laughter. Cricket also helps me relieve stress and gives me a positive
+        break from assignments and study deadlines. The thrill of the sport, combined with the moments shared
+        with friends, makes cricket an activity that I deeply enjoy.
+      </p>
+
+  <img src="images.jpg" alt="iphone" style="max-width:250px; border-radius:15px; margin-left:20px;">
+
+      <p>
+        Learn more about cricket here: 
+        <a href="https://en.wikipedia.org/wiki/Cricket" target="_blank">Cricket Information</a>
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Shoumik | Favourite Things & Activities
+  </footer>
+</body>
+</html>

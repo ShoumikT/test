@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Home</title>
+  <style>
+   body { margin:0; font-family:'Segoe UI',sans-serif; background:#f8f9fa; color:#333; }
+    header { display:flex; justify-content:space-between; align-items:center; padding:1rem 3rem; background:#fff; box-shadow:0 2px 5px rgba(0,0,0,0.1); }
+    header h1 { color:#5a2ecc; }
+    nav a { margin-left:2rem; text-decoration:none; color:#333; font-weight:500; transition:color 0.3s; }
+    nav a:hover { color:#5a2ecc; }
+    .hero { display:flex; justify-content:space-between; align-items:center; padding:4rem 3rem; background:linear-gradient(to right,#fdfdfd,#f0f0f5); }
+    .hero-text { max-width:50%; }
+    .hero-text h2 { font-size:2.5rem; margin-bottom:1rem; }
+    .btn { display:inline-block; margin-top:1.5rem; padding:0.8rem 1.6rem; background:#5a2ecc; color:#fff; font-weight:600; border-radius:8px; text-decoration:none; }
+    .btn:hover { background:#7d4cff; }
+    footer { text-align:center; padding:2rem; color:#777; }
+    .fade { animation:fadeIn 2s ease-in; }
+    @keyframes fadeIn { from{opacity:0;} to{opacity:1;} }
+.skills-section {
+  display: flex;
+  gap: 30px;              
+  justify-content: center;   
+  margin: 2rem auto;
+  max-width: 1200px;
+}
+
+.skills-box {
+  flex: 0 0 50%;   /* each column takes ~45% of the row width */
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.timeline {
+  position: relative;
+  margin: 2rem auto;
+  padding-left: 30px;
+  border-left: 3px solid #5a2ecc; /* vertical line */
+  max-width: 600px;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -12px;
+  top: 5px;
+  width: 20px;
+  height: 20px;
+  background-color: #5a2ecc;
+  border-radius: 50%;
+  border: 3px solid white;
+  box-shadow: 0 0 0 3px #5a2ecc33;
+}
+
+.timeline-content {
+  background: #fff;
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.timeline-content h3 {
+  margin: 0 0 5px;
+  color: #5a2ecc;
+}
+
+.timeline-content p {
+  margin: 0;
+  font-style: italic;
+  color: #444;
+}
+
+</style>
+</head>
+<body>
+  <header>
+    <h1>Portfolio</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="favourite.html">Favourite</a>
+      <a href="places.html">Places</a>
+      
+    </nav>
+  </header>
+
+  <section class="hero fade">
+    <div class="hero-text">
+      <h2>Hello, I’m Shoumik</h2>
+      <p>
+      Welcome to my portfolio! Explore my favourite things, some of the places that inspire me, and my skills in computer science. 
+      I am of Indian ethnicity, and I am proud of my heritage. One of the most famous landmarks in India is the 
+      <a href="https://en.wikipedia.org/wiki/Taj_Mahal" target="_blank">Taj Mahal</a>, a symbol of love and history.
+    </p>
+      <p><em>To be, or not to be, that is the question.” - William Shakespeare
+</em></p>
+      <p style="color:#5a2ecc;"><strong>Student ID:</strong> 14718480</p>
+      
+<div class="gif-section">
+  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExdjFoMWdqNmRpZjdlYnF3eDg2amZ0dnM2aHRidmtkZnFzYjhmcDl4byZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l0MYEwUrE0ei2BAGc/giphy.gif" 
+       alt="Fun GIF" style="max-width:250px; border-radius:15px;">
+
+  <img src="me.png" alt="Profile Picture" style="max-width:250px; border-radius:15px; margin-left:20px;">
+</div>
+
+      <p>
+      I am currently pursuing a Diploma leading to a degree in Computer Science at UTS. I have experience in 
+      programming with Java, Python, and web technologies. Below is a quick interactive highlight of my learning journey:
+    </p>
+    <ul style="list-style: square; margin-left: 1rem;">
+      <li>📚 Completed projects in Java (object-oriented applications)</li>
+      <li>💻 Gained hands-on experience with HTML, CSS, and system design</li>
+      <li>👨‍💻 Aspiring to become a Software Engineer or Data Scientist</li>
+    </ul>
+        <p>
+      Outside academics, my daily life is filled with hobbies and passions. I enjoy playing cricket, exploring technology, 
+      and spending time with family and friends. I also love listening to podcasts and music. Here’s a glimpse into my hobbies:
+    </p>
+    <div class="gif-section">
+      <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExYnc5MHphc3o0cG91aDF0bGdjcHhnNWNncjh1NTRoem4wZDZ5Zjc0dCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3ornkcEKDbtrUYMRfa/giphy.gif" alt="Cricket GIF">
+    </div>
+
+
+  <section class="content fade skills-section">
+  <div class="skills-box">
+    <h2>Skills I Have Learned</h2>
+    <p>Over the past few semesters, I have developed a strong foundation in several areas of computer science. One of the most valuable skills I have gained is proficiency in programming languages such as Java and Python. Through various academic projects, I have applied these languages to solve problems, build simulations, and develop small applications.</p>
+    <p>Another important skill I have developed is object-oriented programming (OOP), which has helped me design modular, reusable, and maintainable code. I also have experience with HTML and CSS, which I have used to create responsive and user-friendly websites, including this portfolio project.</p>
+    <p>Beyond coding, I have learned the basics of data structures and algorithms, which taught me how to approach problem-solving in an efficient and logical way. I have also gained teamwork and collaboration skills through group assignments where we used tools like GitHub to share and manage our code. These learned skills give me confidence in tackling technical challenges and provide a strong foundation for more advanced areas of computer science.</p>
+    </div>
+    
+      <div class="skills-box">
+    <h2>Skills I Am Pursuing</h2>
+    <p>While I have developed a good foundation, I am now pursuing more advanced skills that will expand my expertise. One area I am exploring is machine learning and artificial intelligence, where I am learning how algorithms such as decision trees, neural networks, and clustering can be applied to real-world problems.</p>
+    <p>I am also working to improve my knowledge of data analysis and visualization using Python libraries like Pandas, NumPy, and Matplotlib, as data-driven decision-making has become critical in many industries. Another skill I am pursuing is cybersecurity fundamentals, where I am learning about encryption, authentication, and ways to secure applications against common vulnerabilities.</p>
+    <p>On the systems side, I am focusing on operating systems concepts such as memory management, process scheduling, and file systems, which are essential for understanding how computers actually run programs. I am also exploring cloud computing and distributed systems, since modern applications often run on large-scale platforms that need to be scalable and reliable. By pursuing these skills, I aim to strengthen both my theoretical knowledge and my practical ability to build efficient, secure, and intelligent systems.</p>
+    </div>
+  </section>
+  
+  <section id="education" class="fade">
+  <h2>Education</h2>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>Mount Carmel Catholic College</h3>
+        <p>2019 – 2024</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>UTS College</h3>
+        <p>2025 – Ongoing</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <div>
+      <a href="favourite.html" class="btn">Go to Favourite</a>
+    </div>
+
+
+   <footer>
+    © 2025 Shoumik | All Rights Reserved <br>
+    <a href="mailto:Shoumik.Tripathi@student.uts.edu.au">Shoumik.Tripathi@student.uts.edu.au</a>
+  </footer>
+</body>
+</html>
